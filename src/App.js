@@ -13,6 +13,18 @@ const App = () => {
 
   // experiment with useEffect here!
 
+// useEffect (() => {
+//   console.log("hello")
+// })
+
+// useEffect (() => {
+//   console.log("This is the second one")
+// }, [])
+
+useEffect (() => {
+  console.log("Third one")
+}, [personType])
+
   return (
     <div className="App">
       <div className="form-element">
